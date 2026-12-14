@@ -1,6 +1,13 @@
 
-// CHANGE THIS TO YOUR WHATSAPP BUSINESS NUMBER
+// ==================================
+// OKACUT WEBSITE JAVASCRIPT
+// ==================================
+
+// Replace with your WhatsApp business number.
+// Example: 919876543210
+
 const whatsapp = "918332869946";
+
 
 // PORTFOLIO FILTER
 
@@ -8,35 +15,43 @@ const buttons = document.querySelectorAll(".filters button");
 const images = document.querySelectorAll(".gallery img");
 
 buttons.forEach(button => {
+
     button.addEventListener("click", () => {
 
         buttons.forEach(btn => btn.classList.remove("active"));
+
         button.classList.add("active");
 
         const filter = button.dataset.filter;
 
         images.forEach(img => {
+
             if (filter === "all" || img.dataset.type === filter) {
                 img.classList.remove("hide");
             } else {
                 img.classList.add("hide");
             }
+
         });
+
     });
+
 });
+
 
 // BOOKING FORM
 
 document.getElementById("bookingForm").addEventListener("submit", function(e) {
+
     e.preventDefault();
 
-    const name = document.getElementById("name").value;
-    const phone = document.getElementById("phone").value;
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
     const service = document.getElementById("service").value;
     const date = document.getElementById("date").value;
     const time = document.getElementById("time").value;
-    const location = document.getElementById("location").value;
-    const message = document.getElementById("message").value;
+    const location = document.getElementById("location").value.trim();
+    const message = document.getElementById("message").value.trim();
 
     const text = `
 Hello OKACUT!
@@ -59,19 +74,22 @@ Thank you!
         "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(text),
         "_blank"
     );
+
 });
 
-// CREW APPLICATION
+
+// CREW APPLICATION FORM
 
 document.getElementById("crewForm").addEventListener("submit", function(e) {
+
     e.preventDefault();
 
-    const name = document.getElementById("crewName").value;
-    const city = document.getElementById("city").value;
-    const phone = document.getElementById("crewPhone").value;
+    const name = document.getElementById("crewName").value.trim();
+    const city = document.getElementById("city").value.trim();
+    const phone = document.getElementById("crewPhone").value.trim();
     const role = document.getElementById("role").value;
-    const gear = document.getElementById("gear").value;
-    const portfolio = document.getElementById("portfolio").value;
+    const gear = document.getElementById("gear").value.trim();
+    const portfolio = document.getElementById("portfolio").value.trim();
 
     const text = `
 Hello OKACUT!
@@ -92,13 +110,16 @@ Thank you!
         "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(text),
         "_blank"
     );
+
 });
+
 
 // DISABLE PAST BOOKING DATES
 
 const date = document.getElementById("date");
 
 const today = new Date();
+
 const year = today.getFullYear();
 const month = String(today.getMonth() + 1).padStart(2, "0");
 const day = String(today.getDate()).padStart(2, "0");

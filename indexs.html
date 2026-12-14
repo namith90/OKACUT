@@ -9,8 +9,12 @@
 </head>
 <body>
 
+<!-- NAVBAR -->
+
 <header>
-    <h2 class="logo">OKA<span>CUT.</span></h2>
+    <a href="#home" class="brand">
+        <img src="okacut-logo.png" alt="OKACUT Logo">
+    </a>
 
     <nav>
         <a href="#home">Home</a>
@@ -20,19 +24,26 @@
         <a href="#crew">Join Us</a>
     </nav>
 
-    <a href="#booking" class="nav-btn">Let's Talk</a>
+    <a href="#booking" class="nav-btn">Let's Talk ↗</a>
 </header>
 
-<!-- HERO -->
+<!-- HERO SECTION -->
 
 <section class="hero" id="home">
     <div class="hero-content">
         <p class="small-title">INDEPENDENT CREATIVE STUDIO</p>
-        <h1>We Capture.<br>We Create.<br><span>We Cut.</span></h1>
+
+        <h1>
+            We Capture.<br>
+            We Create.<br>
+            <span>We Cut.</span>
+        </h1>
+
         <p>Turning real moments into stories worth watching.</p>
 
         <a href="#booking" class="btn">Book Your Shoot ↗</a>
     </div>
+
     <p class="hero-caption">ONE STORY. ONE PERFECT CUT.</p>
 </section>
 
@@ -43,6 +54,7 @@
     <h2>Our Services</h2>
 
     <div class="services">
+
         <div class="service">
             <h3>01.</h3>
             <h4>Reels & Social Media</h4>
@@ -60,10 +72,11 @@
             <h4>Films & Weddings</h4>
             <p>Short films, documentaries, wedding films and movie posters.</p>
         </div>
+
     </div>
 </section>
 
-<!-- WORK -->
+<!-- PORTFOLIO -->
 
 <section class="section work" id="work">
     <p class="small-title">OUR CREATIVE WORLD</p>
@@ -77,34 +90,60 @@
     </div>
 
     <div class="gallery">
-        <img data-type="reels" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700" alt="Wedding reel">
-        <img data-type="ads" src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=700" alt="Film camera">
-        <img data-type="weddings" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding photography">
-        <img data-type="ads" src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=700" alt="Film production">
-        <img data-type="reels" src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=700" alt="Event film">
-        <img data-type="weddings" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700" alt="Wedding moments">
+
+        <img data-type="reels"
+        src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700"
+        alt="Wedding reel">
+
+        <img data-type="ads"
+        src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=700"
+        alt="Film camera">
+
+        <img data-type="weddings"
+        src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700"
+        alt="Wedding photography">
+
+        <img data-type="ads"
+        src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=700"
+        alt="Film production">
+
+        <img data-type="reels"
+        src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=700"
+        alt="Event film">
+
+        <img data-type="weddings"
+        src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700"
+        alt="Wedding moments">
+
     </div>
 </section>
 
 <!-- BOOKING -->
 
 <section class="section booking" id="booking">
+
     <div class="booking-info">
         <p class="small-title">LET'S WORK TOGETHER</p>
-        <h2>Have a story?<br><span>Let's shoot it.</span></h2>
+
+        <h2>
+            Have a story?<br>
+            <span>Let's shoot it.</span>
+        </h2>
+
         <p>Tell us what you have in mind. We'll take care of the rest.</p>
     </div>
 
     <form id="bookingForm">
+
         <h3>Book a Shoot</h3>
 
-        <label>Your Name</label>
+        <label for="name">Your Name</label>
         <input type="text" id="name" placeholder="Enter your name" required>
 
-        <label>WhatsApp Number</label>
+        <label for="phone">WhatsApp Number</label>
         <input type="tel" id="phone" placeholder="Your phone number" required>
 
-        <label>Choose Service</label>
+        <label for="service">Choose Service</label>
         <select id="service" required>
             <option value="">Select service</option>
             <option>Instant Reel</option>
@@ -115,10 +154,10 @@
             <option>Short Film</option>
         </select>
 
-        <label>Preferred Date</label>
+        <label for="date">Preferred Date</label>
         <input type="date" id="date" required>
 
-        <label>Preferred Time</label>
+        <label for="time">Preferred Time</label>
         <select id="time" required>
             <option value="">Select time</option>
             <option>Morning (7 AM - 11 AM)</option>
@@ -126,36 +165,41 @@
             <option>Evening (5 PM - 9 PM)</option>
         </select>
 
-        <label>Location</label>
+        <label for="location">Location</label>
         <input type="text" id="location" placeholder="Shoot location" required>
 
-        <label>Tell us about your project</label>
+        <label for="message">Tell us about your project</label>
         <textarea id="message" placeholder="Your ideas..." rows="3"></textarea>
 
         <button type="submit" class="btn">Send Booking Request ↗</button>
+
     </form>
 </section>
 
-<!-- CREW -->
+<!-- CREW REGISTRATION -->
 
 <section class="section crew" id="crew">
+
     <p class="small-title">BECOME PART OF OUR STORY</p>
+
     <h2>Join the OKACUT Crew.</h2>
+
     <p>We are looking for creative people who love making films.</p>
 
     <form id="crewForm">
+
         <h3>Creator Application</h3>
 
-        <label>Full Name</label>
+        <label for="crewName">Full Name</label>
         <input type="text" id="crewName" placeholder="Your name" required>
 
-        <label>City</label>
+        <label for="city">City</label>
         <input type="text" id="city" placeholder="Your city" required>
 
-        <label>WhatsApp Number</label>
+        <label for="crewPhone">WhatsApp Number</label>
         <input type="tel" id="crewPhone" placeholder="Phone number" required>
 
-        <label>Choose Your Role</label>
+        <label for="role">Choose Your Role</label>
         <select id="role" required>
             <option value="">Select role</option>
             <option>Reel Maker</option>
@@ -164,22 +208,28 @@
             <option>Poster Designer</option>
         </select>
 
-        <label>Gear / Software</label>
+        <label for="gear">Gear / Software</label>
         <textarea id="gear" placeholder="Camera, editing software, etc."></textarea>
 
-        <label>Portfolio Link</label>
+        <label for="portfolio">Portfolio Link</label>
         <input type="url" id="portfolio" placeholder="Instagram / Drive / YouTube" required>
 
         <button type="submit" class="btn">Apply Now ↗</button>
+
     </form>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
-    <h2>OKA<span>CUT.</span></h2>
+    <img src="okacut-logo.png" alt="OKACUT Logo" class="footer-logo">
+
     <p>Every Frame. One Perfect Cut.</p>
+
     <p>© 2026 OKACUT. All Rights Reserved.</p>
 </footer>
 
-<script src="script.js"></script>
+<script src="scripts.js"></script>
+
 </body>
 </html>

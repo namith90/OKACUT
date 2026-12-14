@@ -15,6 +15,8 @@ body {
     font-family: Arial, sans-serif;
 }
 
+/* NAVBAR */
+
 header {
     height: 75px;
     padding: 0 8%;
@@ -28,13 +30,15 @@ header {
     z-index: 10;
 }
 
-.logo, footer h2 {
-    font-size: 25px;
-    letter-spacing: -1px;
+.brand {
+    display: flex;
+    align-items: center;
 }
 
-.logo span, footer span {
-    color: #e5a93b;
+.brand img {
+    width: 145px;
+    height: 55px;
+    object-fit: contain;
 }
 
 nav {
@@ -60,6 +64,8 @@ nav a:hover {
     font-size: 12px;
 }
 
+/* HERO */
+
 .hero {
     height: 90vh;
     min-height: 550px;
@@ -68,6 +74,7 @@ nav a:hover {
     justify-content: center;
     padding: 8%;
     position: relative;
+
     background:
     linear-gradient(90deg, #0b0c0e 10%, rgba(11,12,14,.65)),
     url("https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1800") center/cover;
@@ -91,7 +98,8 @@ nav a:hover {
     margin-bottom: 25px;
 }
 
-.hero h1 span, .booking-info h2 span {
+.hero h1 span,
+.booking-info h2 span {
     color: #e5a93b;
 }
 
@@ -125,6 +133,8 @@ nav a:hover {
     color: #aaa;
 }
 
+/* GENERAL SECTIONS */
+
 .section {
     padding: 100px 8%;
 }
@@ -134,6 +144,8 @@ nav a:hover {
     margin-bottom: 40px;
     letter-spacing: -2px;
 }
+
+/* SERVICES */
 
 .services {
     display: grid;
@@ -163,6 +175,8 @@ nav a:hover {
     font-size: 13px;
     line-height: 1.8;
 }
+
+/* PORTFOLIO */
 
 .work {
     background: #121316;
@@ -212,6 +226,8 @@ nav a:hover {
     display: none;
 }
 
+/* BOOKING */
+
 .booking {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -230,6 +246,8 @@ nav a:hover {
     font-size: 14px;
     line-height: 1.8;
 }
+
+/* FORMS */
 
 form {
     background: #14161a;
@@ -260,7 +278,9 @@ input, select, textarea {
     border-radius: 0;
 }
 
-input:focus, textarea:focus, select:focus {
+input:focus,
+textarea:focus,
+select:focus {
     border-color: #e5a93b;
 }
 
@@ -272,6 +292,8 @@ form .btn {
     width: 100%;
     margin-top: 25px;
 }
+
+/* CREW */
 
 .crew {
     background: #121316;
@@ -287,6 +309,8 @@ form .btn {
     max-width: 650px;
 }
 
+/* FOOTER */
+
 footer {
     padding: 40px 8%;
     display: flex;
@@ -297,14 +321,27 @@ footer {
     border-top: 1px solid #292929;
 }
 
+.footer-logo {
+    width: 120px;
+    height: 50px;
+    object-fit: contain;
+}
+
 footer p {
     color: #999;
     font-size: 12px;
 }
 
+/* TABLET */
+
 @media(max-width: 768px) {
+
     header {
         padding: 0 5%;
+    }
+
+    .brand img {
+        width: 110px;
     }
 
     nav {
@@ -341,7 +378,10 @@ footer p {
     }
 }
 
+/* MOBILE */
+
 @media(max-width: 480px) {
+
     header {
         height: auto;
         min-height: 70px;
